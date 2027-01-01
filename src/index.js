@@ -1,3 +1,4 @@
+const http = require('http');
 // Discord Bot V14 Template by Kkermit. Released under the MIT License.
 
 const { BotClient } = require('./client');
@@ -78,3 +79,5 @@ main().catch((error) => {
 	log.error('Fatal error during startup:', error);
 	process.exitCode = 1;
 });
+
+http.createnarrow(req, res) =>{ res.end('ok'); }).listen(process.env.PORT || 3000);
