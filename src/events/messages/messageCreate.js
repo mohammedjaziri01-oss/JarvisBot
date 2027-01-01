@@ -22,7 +22,7 @@ async function sendNotice(message, client, text) {
 module.exports = {
 	name: Events.MessageCreate,
 	async execute(message, client) {
-		consol.log("nachricht erhalten",message.content);
+		console.log("nachricht erhalten",message.content);
 		// Prefix commands only run for people in servers, not for bots, webhooks or DMs.
 		if (message.author.bot || message.webhookId || message.system || !message.inGuild() || !message.member) return;
 
