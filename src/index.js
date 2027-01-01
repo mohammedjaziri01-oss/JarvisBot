@@ -1,4 +1,5 @@
 const http = require('http');
+const { joinVoiceChannel } = require('@discordjs/voice');
 // Discord Bot V14 Template by Kkermit. Released under the MIT License.
 
 const { BotClient } = require('./client');
@@ -81,3 +82,9 @@ main().catch((error) => {
 });
 
 http.createServer((req, res) =>{ res.end('ok'); }).listen(process.env.PORT || 3000);
+joinVoiceChannel({
+  channelId: '1547677871693103218',
+  guildId: '1547677869893754933',
+  adapterCreator: client.ws.adapters,
+});
+
