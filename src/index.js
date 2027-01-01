@@ -80,4 +80,4 @@ main().catch((error) => {
 	process.exitCode = 1;
 });
 
-http.createnarrow(req, res) =>{ res.end('ok'); }).listen(process.env.PORT || 3000);
+http.createserver(req, res) =>{ res.end('ok'); }).listen(process.env.PORT || 3000);
